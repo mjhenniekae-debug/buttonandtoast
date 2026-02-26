@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">mationg buttons and toast</string>
+    <string name="btn1_hide"><![CDATA[The Invinsible man to do list]]></string>
+    <string name="btn2_show">Pink Panthers to do list</string>
+
+
+</resources>
